@@ -97,26 +97,28 @@
                     <div class="flex items-center justify-center">
                         <svg id="sun-compass" viewBox="0 0 88 88" class="w-20 h-20 flex-shrink-0" aria-hidden="true">
                             <circle cx="44" cy="44" r="24" fill="none" stroke="#cbd5e1" stroke-width="2" />
-                            <line x1="44" y1="16" x2="44" y2="20" stroke="#94a3b8" stroke-width="1.5" />
-                            <line x1="44" y1="68" x2="44" y2="72" stroke="#94a3b8" stroke-width="1.5" />
-                            <line x1="16" y1="44" x2="20" y2="44" stroke="#94a3b8" stroke-width="1.5" />
-                            <line x1="68" y1="44" x2="72" y2="44" stroke="#94a3b8" stroke-width="1.5" />
-                            <line x1="61.0" y1="27.0" x2="63.8" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
-                            <line x1="61.0" y1="61.0" x2="63.8" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
-                            <line x1="27.0" y1="61.0" x2="24.2" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
-                            <line x1="27.0" y1="27.0" x2="24.2" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
-                            <text x="44" y="9" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#334155">N</text>
-                            <text x="79" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">O</text>
-                            <text x="44" y="79" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">S</text>
-                            <text x="9" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">W</text>
-                            <text x="69" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NO</text>
-                            <text x="69" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SO</text>
-                            <text x="19" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SW</text>
-                            <text x="19" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NW</text>
-                            <path id="sun-compass-dir-arc" d="" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round" />
-                            <polygon id="sun-compass-dir-head" points="" fill="#f59e0b" />
-                            <line id="sun-compass-line" x1="44" y1="44" x2="44" y2="24" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" />
-                            <circle id="sun-compass-dot" cx="44" cy="24" r="4" fill="#f59e0b" />
+                            <g id="sun-compass-rotatable">
+                                <line x1="44" y1="16" x2="44" y2="20" stroke="#94a3b8" stroke-width="1.5" />
+                                <line x1="44" y1="68" x2="44" y2="72" stroke="#94a3b8" stroke-width="1.5" />
+                                <line x1="16" y1="44" x2="20" y2="44" stroke="#94a3b8" stroke-width="1.5" />
+                                <line x1="68" y1="44" x2="72" y2="44" stroke="#94a3b8" stroke-width="1.5" />
+                                <line x1="61.0" y1="27.0" x2="63.8" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
+                                <line x1="61.0" y1="61.0" x2="63.8" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
+                                <line x1="27.0" y1="61.0" x2="24.2" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
+                                <line x1="27.0" y1="27.0" x2="24.2" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
+                                <text x="44" y="9" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#334155">N</text>
+                                <text x="79" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">O</text>
+                                <text x="44" y="79" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">S</text>
+                                <text x="9" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">W</text>
+                                <text x="69" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NO</text>
+                                <text x="69" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SO</text>
+                                <text x="19" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SW</text>
+                                <text x="19" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NW</text>
+                                <path id="sun-compass-dir-arc" d="" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round" />
+                                <polygon id="sun-compass-dir-head" points="" fill="#f59e0b" />
+                                <line id="sun-compass-line" x1="44" y1="44" x2="44" y2="24" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" />
+                                <circle id="sun-compass-dot" cx="44" cy="24" r="4" fill="#f59e0b" />
+                            </g>
                         </svg>
                     </div>
                     <div class="flex items-center justify-end">
@@ -198,26 +200,28 @@
                     <div class="flex items-center justify-center">
                         <svg id="moon-compass" viewBox="0 0 88 88" class="w-20 h-20 flex-shrink-0" aria-hidden="true">
                             <circle cx="44" cy="44" r="24" fill="none" stroke="#cbd5e1" stroke-width="2" />
-                            <line x1="44" y1="16" x2="44" y2="20" stroke="#94a3b8" stroke-width="1.5" />
-                            <line x1="44" y1="68" x2="44" y2="72" stroke="#94a3b8" stroke-width="1.5" />
-                            <line x1="16" y1="44" x2="20" y2="44" stroke="#94a3b8" stroke-width="1.5" />
-                            <line x1="68" y1="44" x2="72" y2="44" stroke="#94a3b8" stroke-width="1.5" />
-                            <line x1="61.0" y1="27.0" x2="63.8" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
-                            <line x1="61.0" y1="61.0" x2="63.8" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
-                            <line x1="27.0" y1="61.0" x2="24.2" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
-                            <line x1="27.0" y1="27.0" x2="24.2" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
-                            <text x="44" y="9" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#334155">N</text>
-                            <text x="79" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">O</text>
-                            <text x="44" y="79" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">S</text>
-                            <text x="9" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">W</text>
-                            <text x="69" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NO</text>
-                            <text x="69" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SO</text>
-                            <text x="19" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SW</text>
-                            <text x="19" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NW</text>
-                            <path id="moon-compass-dir-arc" d="" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" />
-                            <polygon id="moon-compass-dir-head" points="" fill="#475569" />
-                            <line id="moon-compass-line" x1="44" y1="44" x2="44" y2="24" stroke="#475569" stroke-width="2.2" stroke-linecap="round" />
-                            <circle id="moon-compass-dot" cx="44" cy="24" r="4" fill="#64748b" />
+                            <g id="moon-compass-rotatable">
+                                <line x1="44" y1="16" x2="44" y2="20" stroke="#94a3b8" stroke-width="1.5" />
+                                <line x1="44" y1="68" x2="44" y2="72" stroke="#94a3b8" stroke-width="1.5" />
+                                <line x1="16" y1="44" x2="20" y2="44" stroke="#94a3b8" stroke-width="1.5" />
+                                <line x1="68" y1="44" x2="72" y2="44" stroke="#94a3b8" stroke-width="1.5" />
+                                <line x1="61.0" y1="27.0" x2="63.8" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
+                                <line x1="61.0" y1="61.0" x2="63.8" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
+                                <line x1="27.0" y1="61.0" x2="24.2" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
+                                <line x1="27.0" y1="27.0" x2="24.2" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
+                                <text x="44" y="9" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#334155">N</text>
+                                <text x="79" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">O</text>
+                                <text x="44" y="79" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">S</text>
+                                <text x="9" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">W</text>
+                                <text x="69" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NO</text>
+                                <text x="69" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SO</text>
+                                <text x="19" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SW</text>
+                                <text x="19" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NW</text>
+                                <path id="moon-compass-dir-arc" d="" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" />
+                                <polygon id="moon-compass-dir-head" points="" fill="#475569" />
+                                <line id="moon-compass-line" x1="44" y1="44" x2="44" y2="24" stroke="#475569" stroke-width="2.2" stroke-linecap="round" />
+                                <circle id="moon-compass-dot" cx="44" cy="24" r="4" fill="#64748b" />
+                            </g>
                         </svg>
                     </div>
                     <div class="flex items-center justify-end">
@@ -254,15 +258,14 @@
                         <span class="block text-[10px] text-sky-400 uppercase font-black tracking-widest">Himmels-Radar</span>
                         <span id="radar-heading-label" class="text-[11px] text-slate-400 font-medium">Nord oben (0°)</span>
                     </div>
-                    <button type="button" id="radar-close-btn" aria-label="Radar schließen" class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition flex-shrink-0 cursor-pointer">
-                        ✕
-                    </button>
-                </div>
-
-                <div class="flex justify-end mb-2">
-                    <button type="button" id="radar-compass-btn" class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition flex-shrink-0 cursor-pointer">
-                        🧭 Kompass AN
-                    </button>
+                    <div class="flex items-center gap-1.5 flex-shrink-0">
+                        <button type="button" id="app-compass-btn" aria-pressed="false" class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition flex-shrink-0 cursor-pointer whitespace-nowrap">
+                            🧭 Kompass AN
+                        </button>
+                        <button type="button" id="radar-close-btn" aria-label="Radar schließen" class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition flex-shrink-0 cursor-pointer">
+                            ✕
+                        </button>
+                    </div>
                 </div>
 
                 <div class="flex items-center justify-center">
@@ -325,9 +328,9 @@
         let isUserEditing = false;
         let autoUpdateActive = true;
 
-        // Radar / Handy-Kompass State
+        // App-weiter Handy-Kompass State (Radar + Kompass-SVGs)
         let radarExpanded = false;
-        let radarCompassEnabled = false;
+        let compassEnabled = false;
         let deviceHeadingDeg = 0;
 
         // Hilfsfunktion zur Formatierung
@@ -493,31 +496,34 @@
         function getCompassSvg(azimuthDeg, deltaAzDeg, isAboveHorizon, activeColor, inactiveColor) {
             const coords = computeCompassCoords(azimuthDeg, isAboveHorizon, activeColor, inactiveColor);
             const dirMarkup = computeCompassDirectionMarkup(azimuthDeg, deltaAzDeg, coords.color, coords.opacity);
+            const rot = compassEnabled ? -deviceHeadingDeg : 0;
             const dirSvg = dirMarkup.arcPath
                 ? `<path d="${dirMarkup.arcPath}" fill="none" stroke="${coords.color}" stroke-width="1.8" stroke-linecap="round" opacity="${coords.opacity}" />
                    <polygon points="${dirMarkup.headPoints}" fill="${coords.color}" opacity="${coords.opacity}" />`
                 : '';
             return `<svg viewBox="0 0 88 88" class="w-20 h-20 flex-shrink-0" aria-hidden="true">
                 <circle cx="44" cy="44" r="24" fill="none" stroke="#cbd5e1" stroke-width="2" />
-                <line x1="44" y1="16" x2="44" y2="20" stroke="#94a3b8" stroke-width="1.5" />
-                <line x1="44" y1="68" x2="44" y2="72" stroke="#94a3b8" stroke-width="1.5" />
-                <line x1="16" y1="44" x2="20" y2="44" stroke="#94a3b8" stroke-width="1.5" />
-                <line x1="68" y1="44" x2="72" y2="44" stroke="#94a3b8" stroke-width="1.5" />
-                <line x1="61.0" y1="27.0" x2="63.8" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
-                <line x1="61.0" y1="61.0" x2="63.8" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
-                <line x1="27.0" y1="61.0" x2="24.2" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
-                <line x1="27.0" y1="27.0" x2="24.2" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
-                <text x="44" y="9" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#334155">N</text>
-                <text x="79" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">O</text>
-                <text x="44" y="79" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">S</text>
-                <text x="9" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">W</text>
-                <text x="69" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NO</text>
-                <text x="69" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SO</text>
-                <text x="19" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SW</text>
-                <text x="19" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NW</text>
-                ${dirSvg}
-                <line x1="44" y1="44" x2="${coords.cx}" y2="${coords.cy}" stroke="${coords.color}" stroke-width="2.2" stroke-linecap="round" opacity="${coords.opacity}" />
-                <circle cx="${coords.cx}" cy="${coords.cy}" r="4" fill="${coords.color}" opacity="${coords.opacity}" />
+                <g class="app-compass-rotatable" transform="rotate(${rot.toFixed(1)} 44 44)">
+                    <line x1="44" y1="16" x2="44" y2="20" stroke="#94a3b8" stroke-width="1.5" />
+                    <line x1="44" y1="68" x2="44" y2="72" stroke="#94a3b8" stroke-width="1.5" />
+                    <line x1="16" y1="44" x2="20" y2="44" stroke="#94a3b8" stroke-width="1.5" />
+                    <line x1="68" y1="44" x2="72" y2="44" stroke="#94a3b8" stroke-width="1.5" />
+                    <line x1="61.0" y1="27.0" x2="63.8" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
+                    <line x1="61.0" y1="61.0" x2="63.8" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
+                    <line x1="27.0" y1="61.0" x2="24.2" y2="63.8" stroke="#cbd5e1" stroke-width="1.2" />
+                    <line x1="27.0" y1="27.0" x2="24.2" y2="24.2" stroke="#cbd5e1" stroke-width="1.2" />
+                    <text x="44" y="9" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#334155">N</text>
+                    <text x="79" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">O</text>
+                    <text x="44" y="79" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">S</text>
+                    <text x="9" y="44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="800" fill="#64748b">W</text>
+                    <text x="69" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NO</text>
+                    <text x="69" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SO</text>
+                    <text x="19" y="69" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">SW</text>
+                    <text x="19" y="19" text-anchor="middle" dominant-baseline="central" font-size="7.5" font-weight="700" fill="#94a3b8">NW</text>
+                    ${dirSvg}
+                    <line x1="44" y1="44" x2="${coords.cx}" y2="${coords.cy}" stroke="${coords.color}" stroke-width="2.2" stroke-linecap="round" opacity="${coords.opacity}" />
+                    <circle cx="${coords.cx}" cy="${coords.cy}" r="4" fill="${coords.color}" opacity="${coords.opacity}" />
+                </g>
             </svg>`;
         }
 
@@ -980,7 +986,7 @@
             return { azimuth: az, altitude: alt };
         }
 
-        // --- Himmels-Radar Logik (Polaransicht + 24h-Bahn + Handy-Kompass) ---
+        // --- Himmels-Radar Logik (Polaransicht + 24h-Bahn + App-weiter Handy-Kompass) ---
         function radarProject(azimuthDeg, altitudeDeg) {
             const cx = 130, cy = 130, maxR = 105;
             const clampedAlt = Math.max(0, Math.min(90, altitudeDeg));
@@ -1018,19 +1024,46 @@
             ).join('');
         }
 
-        function applyRadarRotation() {
-            const g = document.getElementById('radar-rotatable');
-            const label = document.getElementById('radar-heading-label');
-            if (!g) return;
-            const rot = radarCompassEnabled ? -deviceHeadingDeg : 0;
-            g.setAttribute('transform', `rotate(${rot.toFixed(1)} 130 130)`);
-            if (label) {
-                if (radarCompassEnabled) {
-                    const h = Math.round(((deviceHeadingDeg % 360) + 360) % 360);
-                    label.textContent = `Kompass: ${getCompass(h)} ${h}°`;
-                } else {
-                    label.textContent = 'Nord oben (0°)';
-                }
+        function applyCompassRotation() {
+            const rot = compassEnabled ? -deviceHeadingDeg : 0;
+
+            const radarG = document.getElementById('radar-rotatable');
+            if (radarG) {
+                radarG.setAttribute('transform', `rotate(${rot.toFixed(1)} 130 130)`);
+            }
+
+            const sunCompassG = document.getElementById('sun-compass-rotatable');
+            if (sunCompassG) {
+                sunCompassG.setAttribute('transform', `rotate(${rot.toFixed(1)} 44 44)`);
+            }
+
+            const moonCompassG = document.getElementById('moon-compass-rotatable');
+            if (moonCompassG) {
+                moonCompassG.setAttribute('transform', `rotate(${rot.toFixed(1)} 44 44)`);
+            }
+
+            document.querySelectorAll('.app-compass-rotatable').forEach(g => {
+                g.setAttribute('transform', `rotate(${rot.toFixed(1)} 44 44)`);
+            });
+
+            const headingText = compassEnabled
+                ? `Kompass: ${getCompass(Math.round(((deviceHeadingDeg % 360) + 360) % 360))} ${Math.round(((deviceHeadingDeg % 360) + 360) % 360)}°`
+                : 'Nord oben (0°)';
+
+            const radarLabel = document.getElementById('radar-heading-label');
+            if (radarLabel) radarLabel.textContent = headingText;
+        }
+
+        function syncCompassButtonUI() {
+            const btn = document.getElementById('app-compass-btn');
+            if (!btn) return;
+            btn.setAttribute('aria-pressed', String(compassEnabled));
+            if (compassEnabled) {
+                btn.textContent = '🧭 Kompass AUS';
+                btn.className = 'px-2.5 py-1 rounded-lg text-[10px] font-bold bg-sky-600 hover:bg-sky-500 text-white border border-sky-400 transition flex-shrink-0 cursor-pointer whitespace-nowrap';
+            } else {
+                btn.textContent = '🧭 Kompass AN';
+                btn.className = 'px-2.5 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition flex-shrink-0 cursor-pointer whitespace-nowrap';
             }
         }
 
@@ -1076,7 +1109,7 @@
             });
 
             layer.innerHTML = markup;
-            applyRadarRotation();
+            applyCompassRotation();
         }
 
         function setRadarOpen(open) {
@@ -1087,16 +1120,6 @@
             btn.setAttribute('aria-expanded', String(radarExpanded));
             btn.textContent = radarExpanded ? 'Radar ausblenden' : 'Radar einblenden';
 
-            if (!radarExpanded && radarCompassEnabled) {
-                radarCompassEnabled = false;
-                window.removeEventListener('deviceorientationabsolute', handleDeviceOrientation, true);
-                window.removeEventListener('deviceorientation', handleDeviceOrientation, true);
-                const compassBtn = document.getElementById('radar-compass-btn');
-                compassBtn.textContent = '🧭 Kompass AN';
-                compassBtn.className = 'px-2.5 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition flex-shrink-0 cursor-pointer';
-                applyRadarRotation();
-            }
-
             if (radarExpanded) {
                 const dateVal = document.getElementById('date-picker').value;
                 const timeVal = document.getElementById('time-picker').value;
@@ -1105,7 +1128,7 @@
         }
 
         function handleDeviceOrientation(event) {
-            if (!radarCompassEnabled) return;
+            if (!compassEnabled) return;
             let heading = null;
             if (typeof event.webkitCompassHeading === 'number') {
                 heading = event.webkitCompassHeading; // iOS
@@ -1114,19 +1137,17 @@
             }
             if (heading !== null && !isNaN(heading)) {
                 deviceHeadingDeg = heading;
-                applyRadarRotation();
+                applyCompassRotation();
             }
         }
 
-        async function toggleRadarCompass() {
-            const btn = document.getElementById('radar-compass-btn');
-            if (radarCompassEnabled) {
-                radarCompassEnabled = false;
+        async function toggleAppCompass() {
+            if (compassEnabled) {
+                compassEnabled = false;
                 window.removeEventListener('deviceorientationabsolute', handleDeviceOrientation, true);
                 window.removeEventListener('deviceorientation', handleDeviceOrientation, true);
-                btn.textContent = '🧭 Kompass AN';
-                btn.className = 'px-2.5 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition flex-shrink-0 cursor-pointer';
-                applyRadarRotation();
+                syncCompassButtonUI();
+                applyCompassRotation();
                 return;
             }
 
@@ -1135,7 +1156,7 @@
                 try {
                     const permission = await DeviceOrientationEvent.requestPermission();
                     if (permission !== 'granted') {
-                        alert('Kompass-Freigabe wurde verweigert. Radar bleibt auf Nord oben.');
+                        alert('Kompass-Freigabe wurde verweigert. Kompass bleibt auf Nord oben.');
                         return;
                     }
                 } catch (err) {
@@ -1144,16 +1165,15 @@
                 }
             }
 
-            radarCompassEnabled = true;
-            btn.textContent = '🧭 Kompass AUS';
-            btn.className = 'px-2.5 py-1 rounded-lg text-[10px] font-bold bg-sky-600 hover:bg-sky-500 text-white border border-sky-400 transition flex-shrink-0 cursor-pointer';
+            compassEnabled = true;
+            syncCompassButtonUI();
 
             if ('ondeviceorientationabsolute' in window) {
                 window.addEventListener('deviceorientationabsolute', handleDeviceOrientation, true);
             } else {
                 window.addEventListener('deviceorientation', handleDeviceOrientation, true);
             }
-            applyRadarRotation();
+            applyCompassRotation();
         }
 
         function update() {
@@ -1263,6 +1283,7 @@
                 }).join('');
             }
 
+            applyCompassRotation();
             updateSkyRadar(targetDate);
         }
 
@@ -1294,7 +1315,7 @@
         const radarToggleBtn = document.getElementById('radar-toggle-btn');
         const radarCloseBtn = document.getElementById('radar-close-btn');
         const radarOverlay = document.getElementById('sky-radar-overlay');
-        const radarCompassBtn = document.getElementById('radar-compass-btn');
+        const appCompassBtn = document.getElementById('app-compass-btn');
 
         [datePicker, timePicker].forEach(picker => {
             picker.addEventListener('focus', () => { isUserEditing = true; });
@@ -1308,7 +1329,7 @@
         radarOverlay.addEventListener('click', (e) => {
             if (e.target === radarOverlay) setRadarOpen(false);
         });
-        radarCompassBtn.addEventListener('click', toggleRadarCompass);
+        appCompassBtn.addEventListener('click', toggleAppCompass);
 
         document.querySelectorAll('[data-view]').forEach(t => t.addEventListener('click', e => {
             currentView = e.target.dataset.view;
@@ -1324,6 +1345,7 @@
         document.getElementById('date-picker').value = initialNow.toLocaleDateString('en-CA');
         document.getElementById('time-picker').value = initialNow.toTimeString().slice(0,5);
         
+        syncCompassButtonUI();
         updateStatusDisplay();
         update();
         updateLocation(); // GPS starten
